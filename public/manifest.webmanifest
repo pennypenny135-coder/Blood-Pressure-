@@ -1,0 +1,20 @@
+{
+  "name": "血壓日誌",
+  "short_name": "血壓日誌",
+  "description": "每日記錄血壓、睇圖、出覆診報告。數據只存喺你部機。",
+  "lang": "zh-HK",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F0FDFA",
+  "theme_color": "#0F766E",
+  "categories": ["health", "medical", "lifestyle"],
+  "icons": [
+    { "src": "icons/192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

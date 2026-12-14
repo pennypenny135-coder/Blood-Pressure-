@@ -1,0 +1,12 @@
+# Cloudflare Pages 設定（純靜態站，無 Functions）
+# 用法：
+#   npm run build
+#   npx wrangler pages deploy        # 會讀取下面嘅 pages_build_output_dir
+#
+# 喺 Cloudflare Dashboard 用 Git 匯入時，build 設定填：
+#   Framework preset : Vite（或 None）
+#   Build command    : npm run build
+#   Build output dir : dist
+name = "bp-log"
+compatibility_date = "2024-11-01"
+pages_build_output_dir = "dist"
